@@ -1,6 +1,8 @@
-# Analyseren
+# Analyseren Cycle 1
 
-Als eerste hebben we een vragenlijst gemaakt die we hebben gebruikt om meer informatie te krijgen van de opdrachtgever. De antwoorden op die vragen hebben we verwerkt in een [gedeeld document](https://docs.google.com/document/d/1eXhMJcFqqyHiWq3AofxCDRAQeFvitIcdYZOw4lJ8ruI/view) met iedereen uit het team.
+We beginnen aan deze opdracht in een groep van 4. Zaynab, Bibek, Koen en ik.
+Als eerste zijn we een vragenlijst gaan maken voor de opdrachtgever. Dit is nodig om meer informatie over de opdracht te verzamelen.
+Ons kennismakingsgesprek met Myrna De Wit (De Hallen) liep niet helemaal als verwacht. Ze kon niet op locatie komen dus had ze een ingesproken bericht verstuurd. In dit bericht stelde ze zichzelf voor, vertelde over de achtergrond van De Hallen en wat ze van de opdracht verwacht. Uit dit spraakbericht hebben we veel antwoorden gekregen op de vragen die we hadden. Hieruit hebben we een briefing geschreven zodat Myrna kan kijken of we de opdracht goed hebben begrepen. [gedeeld document](https://docs.google.com/document/d/1eXhMJcFqqyHiWq3AofxCDRAQeFvitIcdYZOw4lJ8ruI/view) met iedereen uit het team.
 
 Hierna zijn we alvast begonnen met schetsen te maken voor de start van de website. Zodat we alvast een beeld krijgen over hoe we de website zouden willen indelen.
 
