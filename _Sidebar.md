@@ -3,6 +3,6 @@
 ## Development-Lifecycle
 - 🔍[Analyseren](wiki/Analyseren)
 - 🎨[Ontwerpen](wiki/Ontwerpen)
-- 👷🏽[Bouwen](wiki/Installation)
-- 🫂[Integreren](wiki/Installation)
-- ✅[Testen](wiki/Installation)
+- 👷🏽[Bouwen](wiki/Bouwen)
+- 🫂[Integreren](wiki/Integreren)
+- ✅[Testen](wiki/Testen)
