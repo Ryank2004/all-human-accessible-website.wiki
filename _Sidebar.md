@@ -1,7 +1,7 @@
 # De Hallen Project
 
 ## Development-Lifecycle
-- 🔍[Analyseren](wiki/Introduction)
+- 🔍[Analyseren](wiki/Analyseren)
 - 🎨[Ontwerpen](wiki/Installation)
 - 👷🏽[Bouwen](wiki/Installation)
 - 🫂[Integreren](wiki/Installation)
